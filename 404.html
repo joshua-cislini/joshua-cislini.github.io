@@ -4,10 +4,50 @@
 <head>
   <meta charset="utf-8">
   <title>Redirecting...</title>
-  <link rel="canonical" href="https://joshuacislini.com/">
-  <meta http-equiv="refresh" content="0; url=https://joshuacislini.com/">
   <script>
-    window.location.replace("https://joshuacislini.com/" + (window.location.hash || ""));
+    (async function () {
+      const targetOrigin = "https://joshuacislini.com";
+      const path = window.location.pathname;
+      const suffix = window.location.search + window.location.hash;
+
+      try {
+        const res = await fetch("/sitemap.xml");
+        if (res.ok) {
+          const xmlText = await res.text();
+          const doc = new DOMParser().parseFromString(xmlText, "application/xml");
+          const locs = Array.from(doc.querySelectorAll("loc"))
+            .map(el => el.textContent.trim())
+            .filter(Boolean);
+
+          for (const loc of locs) {
+            const locUrl = new URL(loc);
+            const cleanBase = locUrl.pathname.replace(/\/+$/, "");
+            if (!cleanBase) continue;
+
+            const lowerPath = path.toLowerCase();
+            const lowerBase = cleanBase.toLowerCase();
+
+            const isMatch = lowerPath === lowerBase || lowerPath.startsWith(lowerBase + "/");
+            if (!isMatch) continue;
+
+            const exactCase = path.startsWith(cleanBase);
+            if (!exactCase) {
+              const remainder = path.slice(cleanBase.length) || "/";
+              window.location.replace(locUrl.origin + cleanBase + remainder + suffix);
+              return;
+            }
+
+            // Already correct casing, so this is a real 404 inside that project repo.
+            window.location.replace(targetOrigin + "/");
+            return;
+          }
+        }
+      } catch (e) {
+        // Fall through to the default redirect if sitemap.xml cannot be loaded.
+      }
+
+      window.location.replace(targetOrigin + path + suffix);
+    })();
   </script>
 </head>
 
