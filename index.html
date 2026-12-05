@@ -4,15 +4,27 @@
 <head>
   <meta charset="utf-8">
   <title>Redirecting...</title>
-  <link rel="canonical" href="https://joshuacislini.com/">
-  <meta http-equiv="refresh" content="0; url=https://joshuacislini.com/">
   <script>
-    window.location.replace("https://joshuacislini.com/" + (window.location.hash || ""));
+    (function () {
+      const targetUrl = new URL("https://joshuacislini.com/");
+      const incomingParams = new URLSearchParams(window.location.search);
+
+      for (const [key, value] of incomingParams.entries()) {
+        targetUrl.searchParams.append(key, value);
+      }
+
+      if (!targetUrl.searchParams.has("via")) {
+        targetUrl.searchParams.set("via", "github");
+      }
+
+      targetUrl.hash = window.location.hash;
+      window.location.replace(targetUrl.toString());
+    })();
   </script>
 </head>
 
 <body>
-  <p>This site has moved to <a href="https://joshuacislini.com/">joshuacislini.com</a>.</p>
+  <p>This site has moved to <a href="https://joshuacislini.com/?via=github">joshuacislini.com</a>.</p>
 </body>
 
 </html>
