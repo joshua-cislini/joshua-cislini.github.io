@@ -8,7 +8,23 @@
     (async function () {
       const targetOrigin = "https://joshuacislini.com";
       const path = window.location.pathname;
-      const suffix = window.location.search + window.location.hash;
+      const incomingParams = new URLSearchParams(window.location.search);
+      const hash = window.location.hash;
+
+      function buildRedirectUrl(baseHref) {
+        const nextUrl = new URL(baseHref);
+
+        for (const [key, value] of incomingParams.entries()) {
+          nextUrl.searchParams.append(key, value);
+        }
+
+        if (!nextUrl.searchParams.has("via")) {
+          nextUrl.searchParams.set("via", "github");
+        }
+
+        nextUrl.hash = hash;
+        return nextUrl.toString();
+      }
 
       try {
         const res = await fetch("/sitemap.xml");
@@ -33,12 +49,12 @@
             const exactCase = path.startsWith(cleanBase);
             if (!exactCase) {
               const remainder = path.slice(cleanBase.length) || "/";
-              window.location.replace(locUrl.origin + cleanBase + remainder + suffix);
+              window.location.replace(buildRedirectUrl(locUrl.origin + cleanBase + remainder));
               return;
             }
 
             // Already correct casing, so this is a real 404 inside that project repo.
-            window.location.replace(targetOrigin + "/");
+            window.location.replace(buildRedirectUrl(targetOrigin + "/"));
             return;
           }
         }
@@ -46,13 +62,13 @@
         // Fall through to the default redirect if sitemap.xml cannot be loaded.
       }
 
-      window.location.replace(targetOrigin + path + suffix);
+      window.location.replace(buildRedirectUrl(targetOrigin + path));
     })();
   </script>
 </head>
 
 <body>
-  <p>This site has moved to <a href="https://joshuacislini.com/">joshuacislini.com</a>.</p>
+  <p>This site has moved to <a href="https://joshuacislini.com/?via=github">joshuacislini.com</a>.</p>
 </body>
 
 </html>
