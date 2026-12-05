@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /WT-Sight-Editor/
+Allow: /ATS-CV-Scorer/
+Disallow: /
+
+Sitemap: https://joshua-cislini.github.io/sitemap.xml
