@@ -1,5 +1,6 @@
 <p align="center">
-  <a href="https://joshuacislini.com/"><img src="https://joshuacislini.com/assets/og-image.png" alt="OG-Image" width="600"></a>
+  <a href="https://joshuacislini.com/"><img src="https://joshuacislini.com/assets/og-image.png" alt="OG-Image" width="380"></a>
+  <a href="https://joshuacislini.com/"><img src="https://raw.githubusercontent.com/joshua-cislini/joshua-cislini/main/logo.png" alt="Logo" width="380"></a>
 </p>
 
 # [joshua-cislini.github.io](https://joshua-cislini.github.io/) → [joshuacislini.com](https://joshuacislini.com/)
@@ -16,3 +17,4 @@ This repository now serves as a lightweight client-side redirect so visitors and
 > **Disclaimer:**\
 > I am by no means a web developer. My background is primarily in C, embedded C, C++, and C#. \
 > Any web projects here are built purely for recreational purposes with the assistance of AI coding agents.
+> That said, the overall design and layout of my personal portfolio webpage are entirely my own ideas, and my logo was designed and created completely from scratch without any generative AI.
