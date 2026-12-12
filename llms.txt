@@ -1,0 +1,72 @@
+# Joshua Cislini
+
+> Portfolio and engineering resume of Joshua Cislini (`https://joshuacislini.com/`): Electrical Engineering student at HEIA-FR (College of Engineering and Architecture of Fribourg) and Electronics Technician VET with R&D experience at Schindler Aufzüge AG in hardware development, PCBA prototyping, and operational safety.
+
+## About
+
+Hi, I'm Joshua.
+
+I have a strong interest in electronics, programming, automation, and robotics, and enjoy applying my knowledge to practical projects. I am particularly interested in embedded systems, microcontrollers, and electronic circuits, and enjoy tackling technical challenges through hands-on experimentation and independent projects. I am motivated to explore new technologies, develop effective solutions to real-world problems, and continuously expand my technical knowledge and skills.
+
+- **Focus areas:** Electronics, Hardware development, PCBA prototyping, Electrical engineering, Embedded systems, Microcontrollers, Electronic circuits, Automation, Robotics, Operational safety
+- **Honors:** Best Apprentice in Ticino 2025 (AMETI)
+
+## Experience
+
+### Truck Driver & Soldier — [Swiss Armed Forces](https://www.armee.ch/)
+- **Period:** Jul 2025 – Apr 2026 (Full time · 10 months)
+- **Summary:** Completed 10 months of military service in the Swiss Army as a Truck Driver. Responsible for safe personnel and equipment transport, vehicle inspections, maintenance, and timely execution under strict procedures.
+- **Highlights:**
+  - Strengthened responsibility, discipline, teamwork, and adaptability while practicing French and German
+  - Applied structured problem solving, operational safety, and situational awareness under pressure
+
+### Electronics Technician VET — [Schindler Aufzüge AG](https://www.schindler.ch/) · Locarno, Ticino
+- **Period:** Aug 2021 – Jul 2025 (Apprenticeship · 4 years)
+- **Summary:** Developed practical expertise in electronics and hardware development. Joined the R&D team Phygital Hardware, contributing to PCBA PORT prototypes and completing the final graduation project inside the team.
+- **Highlights:**
+  - Awarded Best Apprentice in Ticino for 2025 by [AMETI](https://www.ameti.ch/) based on final exam results
+  - Completed the integrated Technical Professional Maturity across scientific and humanistic subjects
+- **Distinction — AMETI Best Apprentice 2025:** Recognized by [AMETI](https://www.ameti.ch/) as the highest scoring Electronics Technician apprentice across Canton Ticino for 2025.
+
+## Education
+
+### Electrical & Electronics Engineering (Bachelor of Engineering) — [College of Engineering and Architecture of Fribourg](https://www.heia-fr.ch/)
+- **Period:** Sep 2026 – Jul 2029 · Current
+
+### Technical Professional Maturity — [CPT Locarno](https://www.cptlocarno.ti.ch/)
+- **Period:** Sep 2021 – Jun 2025 (Apprenticeship)
+
+### Electronics Technician VET / EFZ / CFC / AFC — [CPT Locarno](https://www.cptlocarno.ti.ch/)
+- **Period:** Sep 2021 – Jun 2025 (Apprenticeship)
+
+## Licences & Certifications
+
+- **CE Category Driving Licence** — [Swiss Armed Forces](https://www.armee.ch/) · Issued Aug 2025 · Status: Valid
+- **ADR Driver Training Certificate** — [Swiss Armed Forces](https://www.armee.ch/) · Issued Sep 2025 · Expires Sep 2030 · Status: Valid
+- **Remote Pilot Certificate (A1/A3 & A2)** — [EASA Aviation Safety Agency](https://www.easa.europa.eu/) · Issued Nov 2022 · Expires Nov 2027 · Status: Valid · [Verify licence (BAZL)](https://www.certificate.bazl.admin.ch/drone/v2/verify?cipher=cY6vYRmOzGUOimQEkM-DIhWPxuwysaf9C7ZJ-HWD3OeFShnojMpcstCijCXNEvmP3JpgwxYbrsa7VQ0wB0bB0QzYJvM7g4gR5jtj6AujyTqpmMGBaFp9edcc7WBW-x2VjTfJtJnG71dPyaSyMLDmdJh8oN3uex_O8ZPenyblmbk)
+
+## Languages
+
+- **Italian:** Native
+- **English:** Bilingual
+- **French:** Limited working
+- **German:** Limited working
+
+## Open Source Activity
+
+- **GitHub Contributions ([github.com/joshua-cislini](https://github.com/joshua-cislini)):** 181 contributions across the last 52 weeks (as of 2026-12-12)
+
+## Contact & Profiles
+
+- **Website:** [joshuacislini.com](https://joshuacislini.com/)
+- **LinkedIn:** [linkedin.com/in/joshua-cislini](https://www.linkedin.com/in/joshua-cislini)
+- **GitHub:** [github.com/joshua-cislini](https://github.com/joshua-cislini)
+- **GitHub Pages:** [joshua-cislini.github.io](https://joshua-cislini.github.io)
+- **Direct Email, Phone & PDF Resume (`Joshua_Cislini_Resume.pdf`):** Intentionally gated behind a human verification check (Cloudflare Turnstile) at [joshuacislini.com/#contact](https://joshuacislini.com/#contact). (Direct email, phone number, and the downloadable PDF resume unlock immediately after completing the verification check.)
+
+## Optional
+
+- [Portfolio Homepage](https://joshuacislini.com/): Full interactive portfolio, GitHub contribution activity chart, and contact gate.
+- [Privacy Notice](https://joshuacislini.com/#privacy): Cookies and tracking: None. This site sets no cookies, serves no ads, and uses no local tracking storage. Hosting: Cloudflare Pages delivers this site and may process visitor IP addresses. Typography: Google Fonts loads Manrope and Geist Mono, which involves a request to Google servers. Performance monitoring: Cronitor Real User Monitoring collects page performance and availability metrics. Web analytics: Cloudflare Web Analytics collects cookie-free, aggregate page view and performance metrics. Contact details: Cloudflare Turnstile and a Cloudflare Worker verify a browser token before revealing contact details. GitHub activity: Static site data renders activity directly, making no external requests to GitHub on page load.
+- [Interactive 404 Terminal](https://joshuacislini.com/404): Custom interactive 404 page.
+- [Sitemap](https://joshuacislini.com/sitemap.xml): XML sitemap for search engines.
