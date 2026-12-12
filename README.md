@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://joshuacislini.com/"><img src="https://joshuacislini.com/assets/og-image.png" alt="OG-Image" width="380"></a>
-  <a href="https://joshuacislini.com/"><img src="https://raw.githubusercontent.com/joshua-cislini/joshua-cislini/main/logo.png" alt="Logo" width="380"></a>
+  <a href="https://joshuacislini.com/"><img src="https://joshuacislini.com/assets/logo.png" alt="Logo" width="380"></a>
 </p>
 
 # [joshua-cislini.github.io](https://joshua-cislini.github.io/) → [joshuacislini.com](https://joshuacislini.com/)
