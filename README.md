@@ -11,3 +11,8 @@ This repository now serves as a lightweight client-side redirect so visitors and
 <p align="center">
   <a href="https://joshua-cislini.cronitorstatus.com/"><img src="https://cronitor.io/badges/k4rpMj/production/adOit7pOBjJUcpzIFfJkNh2bf24/detailed.svg" alt="Ping" width="600"></a>
 </p>
+
+> [!NOTE]
+> **Disclaimer:**\
+> I am by no means a web developer. My background is primarily in C, embedded C, C++, and C#. \
+> Any web projects here are built purely for recreational purposes with the assistance of AI coding agents.
